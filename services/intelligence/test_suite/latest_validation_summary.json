@@ -1,0 +1,158 @@
+{
+  "validation": {
+    "total_tests": 15,
+    "passed": 15,
+    "failed": 0,
+    "stability": "high",
+    "edge_cases_handled": true,
+    "performance_ok": true
+  },
+  "results": [
+    {
+      "name": "synthetic_normal_ecg",
+      "passed": true,
+      "outputs": {
+        "heart_rate": 72.05,
+        "afib_probability": 26.12,
+        "stress_score": 90.07,
+        "quality": "good"
+      }
+    },
+    {
+      "name": "synthetic_tachycardia_ecg",
+      "passed": true,
+      "outputs": {
+        "heart_rate": 117.94,
+        "afib_probability": 21.4,
+        "stress_score": 100.0,
+        "quality": "good"
+      }
+    },
+    {
+      "name": "synthetic_bradycardia_ecg",
+      "passed": true,
+      "outputs": {
+        "heart_rate": 48.07,
+        "afib_probability": 31.53,
+        "stress_score": 81.05,
+        "quality": "good"
+      }
+    },
+    {
+      "name": "gaussian_noise",
+      "passed": true,
+      "outputs": {
+        "quality": "good",
+        "quality_confidence": 0.873,
+        "afib_confidence": 0.324,
+        "afib_probability": 78.55
+      }
+    },
+    {
+      "name": "baseline_drift",
+      "passed": true,
+      "outputs": {
+        "quality": "good",
+        "quality_confidence": 0.852,
+        "afib_confidence": 0.369,
+        "afib_probability": 25.55
+      }
+    },
+    {
+      "name": "signal_dropout",
+      "passed": true,
+      "outputs": {
+        "quality": "good",
+        "quality_confidence": 0.852,
+        "afib_confidence": 0.342,
+        "afib_probability": 74.23
+      }
+    },
+    {
+      "name": "spike_artifacts",
+      "passed": true,
+      "outputs": {
+        "quality": "good",
+        "quality_confidence": 0.869,
+        "afib_confidence": 0.42,
+        "afib_probability": 78.32
+      }
+    },
+    {
+      "name": "empty_signal",
+      "passed": true,
+      "outputs": {
+        "error": "ECG file is empty"
+      }
+    },
+    {
+      "name": "very_short_signal",
+      "passed": true,
+      "outputs": {
+        "heart_rate": 0.0,
+        "quality": "noisy",
+        "segments": 0
+      }
+    },
+    {
+      "name": "flatline_signal",
+      "passed": true,
+      "outputs": {
+        "heart_rate": 0.0,
+        "quality": "bad",
+        "segments": 0
+      }
+    },
+    {
+      "name": "constant_rr_intervals",
+      "passed": true,
+      "outputs": {
+        "heart_rate": 0.0,
+        "quality": "noisy",
+        "segments": 0
+      }
+    },
+    {
+      "name": "sudden_rhythm_change",
+      "passed": true,
+      "outputs": {
+        "heart_rate": 0.0,
+        "quality": "noisy",
+        "segments": 0
+      }
+    },
+    {
+      "name": "repeatability_regression",
+      "passed": true,
+      "outputs": {
+        "probability_variance": 0.0,
+        "segment_signature": [
+          "normal",
+          "normal",
+          "normal",
+          "normal",
+          "normal"
+        ],
+        "afib_probability": 24.19
+      }
+    },
+    {
+      "name": "perf_10k_samples",
+      "passed": true,
+      "outputs": {
+        "elapsed_seconds": 0.0061,
+        "samples": 10000,
+        "heart_rate": 82.11
+      }
+    },
+    {
+      "name": "perf_50k_samples",
+      "passed": true,
+      "outputs": {
+        "elapsed_seconds": 0.0232,
+        "samples": 50000,
+        "heart_rate": 82.01
+      }
+    }
+  ]
+}

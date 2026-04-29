@@ -1,0 +1,16 @@
+{
+  "alerts": [
+    {
+      "type": "stress",
+      "timestamp": "2026-04-28T10:27:54.251146+00:00",
+      "severity": "moderate",
+      "reasoning": [
+        "low variability",
+        "reduced long-term variability",
+        "limited recovery dynamics",
+        "Low RMSSD indicating reduced parasympathetic activity (RMSSD=0.0279)",
+        "Stress score=83.97 (high)"
+      ]
+    }
+  ]
+}

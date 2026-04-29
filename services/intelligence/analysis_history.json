@@ -1,0 +1,13 @@
+{
+  "history": [
+    {
+      "timestamp": "2026-04-28T08:16:05.370354+00:00",
+      "heart_rate": 71.37,
+      "afib_probability": 62.92,
+      "afib_label": "possible-afib",
+      "stress_score": 25.07,
+      "stress_state": "low",
+      "trust_level": "high"
+    }
+  ]
+}

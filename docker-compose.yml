@@ -1,0 +1,9 @@
+services:
+  intelligence:
+    build:
+      context: ./services/intelligence
+    container_name: vitalsos-intelligence
+    ports:
+      - "8000:8000"
+    environment:
+      ECG_SAMPLE_RATE: "250"

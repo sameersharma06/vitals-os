@@ -1,0 +1,12 @@
+{
+  "name": "vitals-os",
+  "private": true,
+  "packageManager": "pnpm@10.33.2",
+  "scripts": {
+    "dev": "corepack pnpm --dir apps/web dev",
+    "build": "corepack pnpm --dir apps/web build",
+    "lint": "corepack pnpm --dir apps/web lint",
+    "intelligence:api": "python3 services/intelligence/api.py",
+    "intelligence:test": "python3 services/intelligence/test_pipeline.py"
+  }
+}

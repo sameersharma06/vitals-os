@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+numpy
+scipy
+pandas
+neurokit2
+python-multipart
+httpx

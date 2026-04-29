@@ -1,0 +1,252 @@
+{
+  "validation": {
+    "cases": {
+      "clean": {
+        "heart_rate": 71.56,
+        "afib_probability": 0.2857,
+        "afib_confidence": 0.179,
+        "stress_score": 92.53,
+        "risk_score": 0.4488,
+        "signal_quality": "good",
+        "trust_level": "high",
+        "segments_count": 2,
+        "reasoning": {
+          "afib": [
+            "low temporal correlation",
+            "non-periodic rhythm"
+          ],
+          "stress": [
+            "low variability",
+            "reduced long-term variability",
+            "limited recovery dynamics"
+          ]
+        },
+        "segment_signature": [
+          [
+            0.0,
+            9.0,
+            "normal"
+          ],
+          [
+            4.5,
+            11.35,
+            "normal"
+          ]
+        ]
+      },
+      "irregular": {
+        "heart_rate": 67.47,
+        "afib_probability": 0.8686,
+        "afib_confidence": 0.6,
+        "stress_score": 0.0,
+        "risk_score": 0.4615,
+        "signal_quality": "good",
+        "trust_level": "moderate",
+        "segments_count": 2,
+        "reasoning": {
+          "afib": [
+            "high RR variability",
+            "low temporal correlation",
+            "non-periodic rhythm",
+            "irregular intervals",
+            "persistent median deviation"
+          ],
+          "stress": [
+            "normalized HRV profile remains balanced"
+          ]
+        },
+        "segment_signature": [
+          [
+            0.0,
+            9.0,
+            "afib"
+          ],
+          [
+            4.5,
+            11.91,
+            "afib"
+          ]
+        ]
+      },
+      "noisy": {
+        "heart_rate": 71.59,
+        "afib_probability": 0.2408,
+        "afib_confidence": 0.007,
+        "stress_score": 10.0,
+        "risk_score": 0.2704,
+        "signal_quality": "noisy",
+        "trust_level": "low",
+        "segments_count": 2,
+        "reasoning": {
+          "afib": [
+            "high RR variability",
+            "low temporal correlation",
+            "non-periodic rhythm",
+            "irregular intervals",
+            "signal quality reduced arrhythmia certainty"
+          ],
+          "stress": [
+            "normalized HRV profile remains balanced"
+          ]
+        },
+        "segment_signature": [
+          [
+            0.0,
+            9.0,
+            "possible-afib"
+          ],
+          [
+            4.5,
+            11.35,
+            "afib"
+          ]
+        ]
+      },
+      "flatline": {
+        "heart_rate": 44.47,
+        "afib_probability": 0.0,
+        "afib_confidence": 0.0,
+        "stress_score": 0.0,
+        "risk_score": 0.2,
+        "signal_quality": "flatline",
+        "trust_level": "low",
+        "segments_count": 1,
+        "reasoning": {
+          "afib": [
+            "high RR variability",
+            "non-periodic rhythm",
+            "irregular intervals",
+            "persistent median deviation",
+            "flatline suppressed arrhythmia detection"
+          ],
+          "stress": [
+            "normalized HRV profile remains balanced"
+          ]
+        },
+        "segment_signature": [
+          [
+            0.0,
+            4.42,
+            "flatline"
+          ]
+        ]
+      },
+      "short": {
+        "heart_rate": 74.07,
+        "afib_probability": 0.0524,
+        "afib_confidence": 0.001,
+        "stress_score": 88.67,
+        "risk_score": 0.4122,
+        "signal_quality": "noisy",
+        "trust_level": "low",
+        "segments_count": 1,
+        "reasoning": {
+          "afib": [
+            "low temporal correlation",
+            "signal quality reduced arrhythmia certainty"
+          ],
+          "stress": [
+            "low variability",
+            "reduced long-term variability",
+            "limited recovery dynamics"
+          ]
+        },
+        "segment_signature": [
+          [
+            0.0,
+            2.65,
+            "normal"
+          ]
+        ]
+      }
+    },
+    "repeatability": {
+      "clean": {
+        "heart_rate_delta": 0.0,
+        "afib_probability_delta": 0.0,
+        "afib_confidence_delta": 0.0,
+        "stress_score_delta": 0.0,
+        "risk_score_delta": 0.0
+      },
+      "irregular": {
+        "heart_rate_delta": 0.0,
+        "afib_probability_delta": 0.0,
+        "afib_confidence_delta": 0.0,
+        "stress_score_delta": 0.0,
+        "risk_score_delta": 0.0
+      },
+      "noisy": {
+        "heart_rate_delta": 0.0,
+        "afib_probability_delta": 0.0,
+        "afib_confidence_delta": 0.0,
+        "stress_score_delta": 0.0,
+        "risk_score_delta": 0.0
+      },
+      "flatline": {
+        "heart_rate_delta": 0.0,
+        "afib_probability_delta": 0.0,
+        "afib_confidence_delta": 0.0,
+        "stress_score_delta": 0.0,
+        "risk_score_delta": 0.0
+      },
+      "short": {
+        "heart_rate_delta": 0.0,
+        "afib_probability_delta": 0.0,
+        "afib_confidence_delta": 0.0,
+        "stress_score_delta": 0.0,
+        "risk_score_delta": 0.0
+      }
+    },
+    "latency_ms": {
+      "clean": {
+        "first": 4.883707995759323,
+        "second": 2.5558749912306666,
+        "avg": 3.719791493494995
+      },
+      "irregular": {
+        "first": 2.4506670015398413,
+        "second": 2.3754590074531734,
+        "avg": 2.4130630044965073
+      },
+      "noisy": {
+        "first": 2.345541986869648,
+        "second": 2.3369160189758986,
+        "avg": 2.3412290029227734
+      },
+      "flatline": {
+        "first": 1.6868750099092722,
+        "second": 1.661749993218109,
+        "avg": 1.6743125015636906
+      },
+      "short": {
+        "first": 1.3088750129099935,
+        "second": 1.3126659905537963,
+        "avg": 1.310770501731895
+      }
+    },
+    "aggregate": {
+      "tests_run": 5,
+      "pass_rate": 1.0,
+      "avg_latency_ms": 2.2918333008419722,
+      "max_latency_ms": 3.719791493494995,
+      "min_latency_ms": 1.310770501731895,
+      "mean_hr_repeat_delta": 0.0,
+      "mean_afib_repeat_delta": 0.0,
+      "mean_stress_repeat_delta": 0.0,
+      "quality_behavior": {
+        "clean": "good",
+        "irregular": "good",
+        "noisy": "noisy",
+        "flatline": "flatline",
+        "short": "noisy"
+      },
+      "trust_behavior": {
+        "clean": "high",
+        "irregular": "moderate",
+        "noisy": "low",
+        "flatline": "low",
+        "short": "low"
+      }
+    }
+  }
+}
