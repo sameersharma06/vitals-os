@@ -1,4 +1,4 @@
-f## 🫀 VitalsOS
+🫀 VitalsOS
 
 **VitalsOS** is a real-time ECG-driven clinical intelligence system that converts raw wearable cardiac data into explainable cardiovascular insights.
 
